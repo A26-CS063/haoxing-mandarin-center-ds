@@ -1,4 +1,3 @@
-# haoxing-mandarin-center-dashboard
 # Dashboard Haoxing Mandarin Center (Data Science)
 
 Dashboard analisis data akademik, administrasi, dan keuangan untuk **Haoxing Mandarin Center Pare**, dibangun dengan Streamlit. Pengguna utamanya adalah admin dan pemilik lembaga.
