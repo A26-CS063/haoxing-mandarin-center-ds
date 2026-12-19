@@ -121,28 +121,22 @@ Berikut merupakan tampilan dari enam halaman dashboard analisis Haoxing Mandarin
 Dashboard analisis Haoxing Mandarin Center terdiri atas enam halaman utama. Berikut beberapa tampilan halaman yang dikembangkan menggunakan Streamlit.
 
 **1. Dashboard Utama**
-
 ![Dashboard Utama](DS%20-Screenshot/Dashboard-Utama.png)
 
 **2. Pendaftaran Siswa**
-
-![Pendaftaran Siswa](screenshots/pendaftaran-siswa.png)
+![Pendaftaran Siswa](DS%20-Screenshot/Pendaftaran-Siswa.png)
 
 **3. Analisis Pembatalan**
-
-![Analisis Pembatalan](screenshots/analisis-pembatalan.png)
+![Analisis Pembatalan](DS%20-Screenshot/Analisis-Pembatalan.png)
 
 **4. Evaluasi Akademik**
-
-![Evaluasi Akademik](screenshots/evaluasi-akademik.png)
+![Evaluasi Akademik](DS%20-Screenshot/Evaluasi-Akademik.png)
 
 **5. Administrasi Pembayaran**
-
 ![Administrasi Pembayaran](DS%20-Screenshot/Administrasi-Pembayaran.png)
 
 **6. Keuangan Bulanan**
-
-![Keuangan Bulanan](screenshots/keuangan-bulanan.png)
+![Keuangan Bulanan](DS%20-Screenshot/Keuangan-Bulanan.png)
 
 *Catatan: Seluruh tangkapan layar menggunakan data dummy yang dibuat oleh tim Data Science untuk keperluan pengujian dan demonstrasi dashboard.*
 
