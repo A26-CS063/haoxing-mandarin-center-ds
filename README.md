@@ -189,7 +189,6 @@ Perbaikan yang dilakukan dari hasil uji: pembagian dengan nol saat tabel kosong,
 ├── kamus_data_haoxing.xlsx      # kamus data dan aturan pembersihan
 ├── secrets.toml.example         # contoh pengaturan sinkronisasi web (belum diaktifkan)
 ├── *.csv                        # data dummy (mentah dan bersih)
-└── [ISI nama file notebook].ipynb   # analisis lima pertanyaan bisnis
 ```
 
 ## 9. Keterbatasan dan rencana lanjutan
