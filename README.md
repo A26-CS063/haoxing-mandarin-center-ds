@@ -108,6 +108,38 @@ Detail analisis: https://colab.research.google.com/drive/13f-gYuZN4Sm7oTiFBUwoP6
 
 **Tabel yang dipakai:** `registrations`, `status_history`, `refunds`, `assessments`, `registration_payment_summary`, `ledger`, `payments`, `reviews`. Tabel yang tidak ada dianggap kosong (nilai 0).
 
+
+
+### Tampilan Dashboard
+
+Berikut merupakan tampilan dari enam halaman dashboard analisis Haoxing Mandarin Center yang dikembangkan menggunakan Streamlit.
+
+**1. Dashboard Utama**
+
+![Dashboard Utama](screenshots/dashboard-utama.png)
+
+**2. Pendaftaran Siswa**
+
+![Pendaftaran Siswa](screenshots/pendaftaran-siswa.png)
+
+**3. Analisis Pembatalan**
+
+![Analisis Pembatalan](screenshots/analisis-pembatalan.png)
+
+**4. Evaluasi Akademik**
+
+![Evaluasi Akademik](screenshots/evaluasi-akademik.png)
+
+**5. Administrasi Pembayaran**
+
+![Administrasi Pembayaran](screenshots/administrasi-pembayaran.png)
+
+**6. Keuangan Bulanan**
+
+![Keuangan Bulanan](screenshots/keuangan-bulanan.png)
+
+*Catatan: Seluruh tangkapan layar menggunakan data dummy yang dibuat oleh tim Data Science untuk keperluan pengujian dan demonstrasi dashboard.*
+
 ## 6. Menjalankan dan deploy
 
 **Menjalankan di komputer**
