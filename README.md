@@ -114,9 +114,15 @@ Detail analisis: https://colab.research.google.com/drive/13f-gYuZN4Sm7oTiFBUwoP6
 
 Berikut merupakan tampilan dari enam halaman dashboard analisis Haoxing Mandarin Center yang dikembangkan menggunakan Streamlit.
 
+
+
+### Tampilan Dashboard
+
+Dashboard analisis Haoxing Mandarin Center terdiri atas enam halaman utama. Berikut beberapa tampilan halaman yang dikembangkan menggunakan Streamlit.
+
 **1. Dashboard Utama**
 
-![Dashboard Utama](Screenshot/Dashboard-Utama.png)
+![Dashboard Utama](screenshots/dashboard-utama.png)
 
 **2. Pendaftaran Siswa**
 
