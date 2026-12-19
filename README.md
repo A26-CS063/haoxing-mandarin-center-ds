@@ -122,7 +122,7 @@ Dashboard analisis Haoxing Mandarin Center terdiri atas enam halaman utama. Beri
 
 **1. Dashboard Utama**
 
-![Dashboard Utama](DS%20-%20Screenshot/Dashboard-Utama.png)
+![Dashboard Utama](DS%20-Screenshot/Dashboard-Utama.png)
 
 **2. Pendaftaran Siswa**
 
@@ -138,7 +138,7 @@ Dashboard analisis Haoxing Mandarin Center terdiri atas enam halaman utama. Beri
 
 **5. Administrasi Pembayaran**
 
-![Administrasi Pembayaran](DS%20-%20Screenshot/Administrasi-Pembayaran.png)
+![Administrasi Pembayaran](DS%20-Screenshot/Administrasi-Pembayaran.png)
 
 **6. Keuangan Bulanan**
 
