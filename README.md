@@ -122,7 +122,7 @@ Dashboard analisis Haoxing Mandarin Center terdiri atas enam halaman utama. Beri
 
 **1. Dashboard Utama**
 
-![Dashboard Utama](screenshots/dashboard-utama.png)
+![Dashboard Utama](DS%20-%20Screenshot/Dashboard-Utama.png)
 
 **2. Pendaftaran Siswa**
 
@@ -138,7 +138,7 @@ Dashboard analisis Haoxing Mandarin Center terdiri atas enam halaman utama. Beri
 
 **5. Administrasi Pembayaran**
 
-![Administrasi Pembayaran](screenshots/administrasi-pembayaran.png)
+![Administrasi Pembayaran](DS%20-%20Screenshot/Administrasi-Pembayaran.png)
 
 **6. Keuangan Bulanan**
 
@@ -177,8 +177,8 @@ streamlit run DASHBOARD.py
 |---|---|---|
 | Unggah data mentah lengkap (16 tabel) | Angka sama dengan notebook: 1.467 registrasi, 198 batal, 49 refund, 1.236 lunas | Lulus |
 | Data tidak seragam (label, Rupiah, tanggal) | Dibersihkan otomatis dan tercatat di laporan kualitas data | Lulus |
-| Tabel kosong atau belum ada (mis. belum ada refund) | Dashboard tetap tampil, nilai 0, ada catatan | Lulus pada uji skrip (19 skenario di 6 halaman). Uji di aplikasi: [ISI] |
-| Unggah CSV jurnal keuangan dari sistem web | Halaman Keuangan Bulanan terisi | Lulus pada uji dengan file asli (1.931 transaksi). Uji di aplikasi: [ISI] |
+| Tabel kosong atau belum ada (mis. belum ada refund) | Dashboard tetap tampil, nilai 0, ada catatan | Lulus pada uji skrip (19 skenario di 6 halaman). |
+| Unggah CSV jurnal keuangan dari sistem web | Halaman Keuangan Bulanan terisi | Lulus pada uji dengan file asli (1.931 transaksi). |
 | Unduh data bersih | Nama, kontak, dan email tidak ikut | Lulus |
 | Belum ada data | Kartu "Silakan input data", tanpa analisis | Lulus |
 
@@ -195,6 +195,13 @@ Perbaikan yang dilakukan dari hasil uji: pembagian dengan nol saat tabel kosong,
 ├── kamus_data_haoxing.xlsx      # kamus data dan aturan pembersihan
 ├── secrets.toml.example         # contoh pengaturan sinkronisasi web (belum diaktifkan)
 ├── *.csv                        # data dummy (mentah dan bersih)
+├── DS - Screenshot/
+    ├── dashboard-utama.png
+    ├── pendaftaran-siswa.png
+    ├── analisis-pembatalan.png
+    ├── evaluasi-akademik.png
+    ├── administrasi-pembayaran.png
+    └── keuangan-bulanan.png
 ```
 
 ## 9. Keterbatasan dan rencana lanjutan
