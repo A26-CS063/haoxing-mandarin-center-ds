@@ -116,7 +116,7 @@ Berikut merupakan tampilan dari enam halaman dashboard analisis Haoxing Mandarin
 
 **1. Dashboard Utama**
 
-![Dashboard Utama](screenshots/dashboard-utama.png)
+![Dashboard Utama](Screenshot/Dashboard-Utama.png)
 
 **2. Pendaftaran Siswa**
 
